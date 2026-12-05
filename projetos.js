@@ -43,7 +43,7 @@ const PROJETOS = [
     segmento: "Estética e beleza",
     categoria: "Beleza",
     local: "",
-    link: "[LINK]",
+    link: "https://pixel-perfect-replay-66247.lovable.app",
     foto: "assets/plaquinhas/studio-sofis.jpg"
   },
   {
@@ -51,7 +51,7 @@ const PROJETOS = [
     segmento: "Boutique de carnes premium",
     categoria: "Alimentação e Bebidas",
     local: "",
-    link: "[LINK]",
+    link: "https://r-grill-meat-market.lovable.app",
     foto: "assets/plaquinhas/3r-grill.jpg"
   },
   {
@@ -67,7 +67,7 @@ const PROJETOS = [
     segmento: "Roupas e acessórios",
     categoria: "Comércio e Serviços",
     local: "",
-    link: "[LINK]",
+    link: "https://elis-boutique-style-story.lovable.app",
     foto: "assets/plaquinhas/elis-boutique.jpg"
   },
   {
@@ -75,7 +75,7 @@ const PROJETOS = [
     segmento: "Presentes e variedades",
     categoria: "Comércio e Serviços",
     local: "",
-    link: "[LINK]",
+    link: "https://morekos-pocket-bazaar.lovable.app",
     foto: "assets/plaquinhas/morekos-virtual.jpg"
   },
   {
@@ -83,7 +83,7 @@ const PROJETOS = [
     segmento: "Banho e tosa",
     categoria: "Comércio e Serviços",
     local: "",
-    link: "[LINK]",
+    link: "https://beto-paws-and-polish.lovable.app",
     foto: "assets/plaquinhas/pet-beto.jpg"
   },
   {
@@ -91,8 +91,16 @@ const PROJETOS = [
     segmento: "Construção e decoração",
     categoria: "Comércio e Serviços",
     local: "Ferraz de Vasconcelos",
-    link: "[LINK]",
+    link: "https://jm-real-lar-e-acabamento.lovable.app",
     foto: "assets/plaquinhas/jm-real.jpg"
+  },
+  {
+    nome: "Barbearia do Pedrinho",
+    segmento: "Barbearia",
+    categoria: "Beleza",
+    local: "",
+    link: "https://pedrinho-first-come-fade.lovable.app",
+    foto: "assets/plaquinhas/barbearia-do-pedrinho.jpg"
   },
   {
     nome: "Pet Shop Fagundes",
@@ -107,22 +115,6 @@ const PROJETOS = [
     segmento: "Odontologia",
     categoria: "Saúde",
     local: "Guaianazes",
-    link: "[LINK]",
-    foto: ""
-  },
-  {
-    nome: "Barbearia do Pedrinho",
-    segmento: "Barbearia",
-    categoria: "Beleza",
-    local: "",
-    link: "[LINK]",
-    foto: ""
-  },
-  {
-    nome: "Marisa da Sobrancelhas",
-    segmento: "Sobrancelhas e cílios",
-    categoria: "Beleza",
-    local: "Itaquera",
     link: "[LINK]",
     foto: ""
   }
