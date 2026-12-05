@@ -28,7 +28,7 @@ const PROJETOS = [
     categoria: "Alimentação e Bebidas",
     local: "Guaianazes",
     link: "https://fagundesnfc.github.io/toatoa-adega",
-    foto: ""   // ex.: "assets/plaquinhas/toatoa-adega.jpg"
+    foto: "assets/plaquinhas/toatoa.jpg"
   },
   {
     nome: "Weliton Som",
@@ -36,31 +36,7 @@ const PROJETOS = [
     categoria: "Comércio e Serviços",
     local: "Vila Fukuya",
     link: "https://fagundesnfc.github.io/weliton-som",
-    foto: ""   // ex.: "assets/plaquinhas/weliton-som.jpg"
-  },
-  {
-    nome: "Pet Shop Fagundes",
-    segmento: "Banho e tosa",
-    categoria: "Comércio e Serviços",
-    local: "Ferraz de Vasconcelos",
-    link: "https://fagundesnfc.github.io/petshop-fagundes",
-    foto: ""   // ex.: "assets/plaquinhas/petshop-fagundes.jpg"
-  },
-  {
-    nome: "Start Clínica Odontológica",
-    segmento: "Odontologia",
-    categoria: "Saúde",
-    local: "Guaianazes",
-    link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/start-clinica.jpg"
-  },
-  {
-    nome: "JM Real Construção & Decoração",
-    segmento: "Construção e decoração",
-    categoria: "Comércio e Serviços",
-    local: "Ferraz de Vasconcelos",
-    link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/jm-real.jpg"
+    foto: "assets/plaquinhas/weliton-som.jpg"
   },
   {
     nome: "Studio Sofis",
@@ -68,31 +44,7 @@ const PROJETOS = [
     categoria: "Beleza",
     local: "",
     link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/studio-sofis.jpg"
-  },
-  {
-    nome: "Moreko's Virtual",
-    segmento: "Presentes e variedades",
-    categoria: "Comércio e Serviços",
-    local: "",
-    link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/morekos-virtual.jpg"
-  },
-  {
-    nome: "Barbearia do Pedrinho",
-    segmento: "Barbearia",
-    categoria: "Beleza",
-    local: "",
-    link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/barbearia-do-pedrinho.jpg"
-  },
-  {
-    nome: "Marisa da Sobrancelhas",
-    segmento: "Sobrancelhas e cílios",
-    categoria: "Beleza",
-    local: "Itaquera",
-    link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/marisa-sobrancelhas.jpg"
+    foto: "assets/plaquinhas/studio-sofis.jpg"
   },
   {
     nome: "3R Grill",
@@ -100,6 +52,78 @@ const PROJETOS = [
     categoria: "Alimentação e Bebidas",
     local: "",
     link: "[LINK]",
-    foto: ""   // ex.: "assets/plaquinhas/3r-grill.jpg"
+    foto: "assets/plaquinhas/3r-grill.jpg"
+  },
+  {
+    nome: "Grupo Alencar",
+    segmento: "Odontologia e harmonização facial",
+    categoria: "Saúde",
+    local: "",
+    link: "[LINK]",
+    foto: "assets/plaquinhas/grupo-alencar.jpg"
+  },
+  {
+    nome: "Elis Boutique",
+    segmento: "Roupas e acessórios",
+    categoria: "Comércio e Serviços",
+    local: "",
+    link: "[LINK]",
+    foto: "assets/plaquinhas/elis-boutique.jpg"
+  },
+  {
+    nome: "Moreko's Virtual",
+    segmento: "Presentes e variedades",
+    categoria: "Comércio e Serviços",
+    local: "",
+    link: "[LINK]",
+    foto: "assets/plaquinhas/morekos-virtual.jpg"
+  },
+  {
+    nome: "Pet Beto",
+    segmento: "Banho e tosa",
+    categoria: "Comércio e Serviços",
+    local: "",
+    link: "[LINK]",
+    foto: "assets/plaquinhas/pet-beto.jpg"
+  },
+  {
+    nome: "JM Real Construção & Decoração",
+    segmento: "Construção e decoração",
+    categoria: "Comércio e Serviços",
+    local: "Ferraz de Vasconcelos",
+    link: "[LINK]",
+    foto: "assets/plaquinhas/jm-real.jpg"
+  },
+  {
+    nome: "Pet Shop Fagundes",
+    segmento: "Banho e tosa",
+    categoria: "Comércio e Serviços",
+    local: "Ferraz de Vasconcelos",
+    link: "https://fagundesnfc.github.io/petshop-fagundes",
+    foto: ""
+  },
+  {
+    nome: "Start Clínica Odontológica",
+    segmento: "Odontologia",
+    categoria: "Saúde",
+    local: "Guaianazes",
+    link: "[LINK]",
+    foto: ""
+  },
+  {
+    nome: "Barbearia do Pedrinho",
+    segmento: "Barbearia",
+    categoria: "Beleza",
+    local: "",
+    link: "[LINK]",
+    foto: ""
+  },
+  {
+    nome: "Marisa da Sobrancelhas",
+    segmento: "Sobrancelhas e cílios",
+    categoria: "Beleza",
+    local: "Itaquera",
+    link: "[LINK]",
+    foto: ""
   }
 ];
