@@ -1,0 +1,4 @@
+Coloque aqui as fotos das plaquinhas (.jpg ou .webp, até ~1600px de largura).
+- Foto da plaquinha de um cliente do portfólio: use o nome indicado em projetos.js
+  (ex.: toatoa-adega.jpg) e preencha o campo foto daquele cliente.
+- Foto para a galeria: adicione uma linha em galeria.js.
