@@ -150,20 +150,34 @@ button { font: inherit; cursor: pointer; }
 @media (min-width: 600px) { .stat { padding: 26px 20px; } .stat > span { font-size: 1rem; } }
 
 /* ---------- Contato rápido ---------- */
+/* Celular: 3 cartões compactos lado a lado */
 .quick { padding: 14px 0 10px; }
-.quick__grid { display: grid; gap: 12px; }
-.qc { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); transition: transform .3s var(--ease), border-color .3s; }
+.quick__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.qc { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; gap: 6px; padding: 12px 6px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--border); transition: transform .3s var(--ease), border-color .3s; min-width: 0; }
 a.qc:hover { transform: translateY(-3px); border-color: rgba(0,229,160,.35); }
-.qc__ico { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #fff; }
-.qc__ico svg { width: 24px; height: 24px; }
+.qc__ico { flex: none; width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: #fff; }
+.qc__ico svg { width: 20px; height: 20px; }
 .qc--wa .qc__ico { background: var(--whatsapp); }
 .qc--ig .qc__ico { background: linear-gradient(45deg, #f9a825, #e1306c 50%, #833ab4); }
 .qc--pix .qc__ico { background: #32bcad; }
-.qc__txt { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
-.qc__txt small { color: var(--muted); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
-.qc__txt b { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
-.qc--pix { flex-wrap: wrap; }
-.qc--pix .btn { margin-left: auto; }
+.qc__txt { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; width: 100%; }
+.qc__txt small { color: var(--muted); font-size: .62rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.qc__txt b { font-size: .7rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+@media (min-width: 600px) { .qc { padding: 16px 10px; } .qc__txt small { font-size: .72rem; } .qc__txt b { font-size: .9rem; } .qc__ico { width: 42px; height: 42px; } }
+.qc--pix .btn { padding: .35em .7em; font-size: .66rem; white-space: normal; line-height: 1.2; }
+@media (max-width: 360px) { .quick__grid { gap: 6px; } .qc { padding: 10px 4px; } .qc__txt b { font-size: .6rem; } .qc__txt small { font-size: .56rem; } }
+
+@media (min-width: 900px) {
+  .quick__grid { gap: 12px; }
+  .qc { flex-direction: row; text-align: left; gap: 14px; padding: 14px 16px; border-radius: var(--radius); }
+  .qc__ico { width: 46px; height: 46px; border-radius: 14px; }
+  .qc__ico svg { width: 24px; height: 24px; }
+  .qc__txt small { font-size: .78rem; }
+  .qc__txt { width: auto; }
+  .qc__txt b { font-size: 1.05rem; }
+  .qc--pix { flex-wrap: wrap; }
+  .qc--pix .btn { margin-left: auto; font-size: .9rem; padding: .55em 1.1em; white-space: nowrap; }
+}
 
 /* ---------- Seções ---------- */
 .section { padding: 80px 0; }
