@@ -21,10 +21,6 @@
   var ano = document.getElementById("ano");
   if (ano) ano.textContent = new Date().getFullYear();
 
-  /* ---------- Contador de empresas ---------- */
-  var cEmp = document.getElementById("contador-empresas");
-  if (cEmp) cEmp.setAttribute("data-target", projetos.length);
-
   /* ---------- Portfólio ---------- */
   var grid = document.getElementById("portfolio-grid");
   var PH_FOTO = '<div class="pcard__ph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tap"/></svg><span>Foto da plaquinha</span></div>';

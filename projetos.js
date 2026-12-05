@@ -17,8 +17,8 @@
                 assets/plaquinhas/ (ex.: "assets/plaquinhas/toatoa-adega.jpg").
                 Deixe "" e o card mostra o espaço "Foto da plaquinha".
 
-   O contador "empresas atendidas" é calculado sozinho
-   pela quantidade de clientes desta lista.
+   O número "empresas atendidas" lá em cima é fixo (50).
+   Para mudar, edite data-target="50" no index.html.
    ========================================================= */
 
 const PROJETOS = [
