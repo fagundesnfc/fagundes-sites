@@ -149,6 +149,22 @@ button { font: inherit; cursor: pointer; }
 .stat > span { color: var(--muted); font-weight: 500; font-size: .8rem; line-height: 1.3; margin-top: 6px; }
 @media (min-width: 600px) { .stat { padding: 26px 20px; } .stat > span { font-size: 1rem; } }
 
+/* ---------- Contato rápido ---------- */
+.quick { padding: 14px 0 10px; }
+.quick__grid { display: grid; gap: 12px; }
+.qc { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); transition: transform .3s var(--ease), border-color .3s; }
+a.qc:hover { transform: translateY(-3px); border-color: rgba(0,229,160,.35); }
+.qc__ico { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #fff; }
+.qc__ico svg { width: 24px; height: 24px; }
+.qc--wa .qc__ico { background: var(--whatsapp); }
+.qc--ig .qc__ico { background: linear-gradient(45deg, #f9a825, #e1306c 50%, #833ab4); }
+.qc--pix .qc__ico { background: #32bcad; }
+.qc__txt { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.qc__txt small { color: var(--muted); font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.qc__txt b { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.qc--pix { flex-wrap: wrap; }
+.qc--pix .btn { margin-left: auto; }
+
 /* ---------- Seções ---------- */
 .section { padding: 80px 0; }
 .section--alt { background: var(--bg-2); border-block: 1px solid var(--border); }
@@ -308,6 +324,7 @@ button { font: inherit; cursor: pointer; }
   .filters { flex-wrap: wrap; justify-content: center; overflow: visible; margin-inline: 0; padding-inline: 0; }
 }
 @media (min-width: 900px) {
+  .quick__grid { grid-template-columns: 1fr 1fr 1.4fr; }
   .nav { display: flex; }
   .hero { padding: 150px 0 90px; }
   .hero__grid { grid-template-columns: 1.1fr .9fr; }
