@@ -183,11 +183,12 @@ button { font: inherit; cursor: pointer; }
 .checklist li { position: relative; padding-left: 34px; font-weight: 500; }
 .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; background: rgba(0,229,160,.15); color: var(--accent); display: grid; place-items: center; font-size: .8rem; font-weight: 800; }
 .kit__demo { display: flex; flex-direction: column; gap: 16px; }
-.kit__img, .kit__ph { width: 100%; aspect-ratio: 4 / 3; border-radius: var(--radius-sm); object-fit: cover; }
-.kit__ph { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--muted); font-size: .9rem; font-weight: 600;
-  border: 2px dashed rgba(255,255,255,.14);
-  background: radial-gradient(circle at 25% 15%, rgba(0,229,160,.14), transparent 55%), radial-gradient(circle at 85% 95%, rgba(108,92,255,.22), transparent 55%), var(--surface-2); }
-.kit__ph svg { width: 40px; height: 40px; color: var(--accent); opacity: .85; }
+.kit__example { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.kit__photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.kit__photos figure { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.kit__photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--border); transition: transform .4s var(--ease); }
+.kit__photos img:hover { transform: scale(1.05); }
+.kit__photos figcaption { font-size: .74rem; font-weight: 600; color: var(--muted); text-align: center; line-height: 1.25; }
 .kit__demo .btn { width: 100%; }
 
 .cards { display: grid; gap: 18px; }
