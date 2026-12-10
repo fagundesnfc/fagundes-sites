@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fagundes NFC | Plaquinhas NFC e sites para empresas em São Paulo</title>
-  <meta name="description" content="Plaquinhas NFC, placas de avaliação do Google e sites para pequenos comércios em São Paulo. Com um toque, seu cliente avalia no Google, chama no WhatsApp, segue no Instagram e paga no Pix. +50 plaquinhas entregues.">
+  <meta name="description" content="Plaquinhas inteligentes com NFC e QR Code, placas de avaliação do Google e sites profissionais para empresas em São Paulo. Com um toque, seu cliente avalia no Google, chama no WhatsApp, segue no Instagram e paga no Pix. +50 plaquinhas entregues.">
   <meta name="theme-color" content="#07080d">
 
   <!-- Open Graph (prévia ao mandar o link no WhatsApp) -->
@@ -43,36 +43,39 @@
         <span class="brand__name">Fagundes <b>NFC</b></span>
       </a>
       <nav class="nav" aria-label="Menu principal">
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#trabalhos">Trabalhos</a>
+        <a href="#kits">Kits</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#como-funciona" class="nav__extra">Como funciona</a>
         <a href="#contato">Contato</a>
       </nav>
-      <a class="btn btn--sm btn--primary js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn--sm btn--primary js-wa topbar__wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </header>
 
   <main>
-    <!-- ===== 1. HERO ===== -->
+    <!-- ===== 1. ABERTURA ===== -->
     <section class="hero" id="inicio">
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__grid">
         <div class="hero__text reveal">
-          <span class="eyebrow"><span class="dot"></span> Tecnologia NFC para pequenos negócios</span>
-          <h1>Seu negócio no celular do cliente <span class="grad">com um toque</span></h1>
-          <p class="lead">Uma plaquinha NFC com a sua logo no balcão. O cliente encosta o celular e abre o site da sua empresa, com tudo num lugar só: avaliação no Google, WhatsApp, Instagram, localização e Pix.</p>
+          <span class="eyebrow"><span class="dot"></span> Plaquinhas NFC + QR Code • Sites para empresas</span>
+          <h1>Facilite o contato dos seus clientes com <span class="grad">plaquinhas inteligentes e sites profissionais</span></h1>
+          <p class="lead">Com um toque ou pela câmera, seu cliente avalia no Google, chama no WhatsApp, segue no Instagram e paga no Pix.</p>
           <div class="hero__ctas">
             <a class="btn btn--primary btn--lg js-wa" href="#" target="_blank" rel="noopener">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-              Quero o meu kit
+              Falar no WhatsApp
             </a>
-            <a class="btn btn--ghost btn--lg" href="#trabalhos">Ver trabalhos</a>
+            <a class="btn btn--ghost btn--lg" href="#kits">Ver os kits</a>
           </div>
-          <p class="hero__note">Atendimento em São Paulo • Entrega rápida • Sem mensalidade escondida</p>
+          <ul class="proof" aria-label="Números da Fagundes NFC">
+            <li><strong><span class="js-count" data-target="50" data-prefix="+">+50</span></strong><span>plaquinhas entregues</span></li>
+            <li><strong><span class="js-count" data-target="50">50</span></strong><span>empresas atendidas</span></li>
+            <li><strong>SP</strong><span>atendimento em São Paulo</span></li>
+          </ul>
         </div>
 
-        <!-- Mockup da plaquinha. Para usar uma FOTO real, troque o conteúdo de .hero__visual por:
-             <img src="assets/hero-plaquinha.png" alt="Plaquinha NFC Fagundes" class="hero__photo"> -->
+        <!-- Mockup da plaquinha (aparece só no computador) -->
         <div class="hero__visual reveal" aria-hidden="true">
           <div class="plate">
             <div class="plate__logo">SUA<br>LOGO</div>
@@ -96,26 +99,8 @@
       </div>
     </section>
 
-    <!-- ===== 2. NÚMEROS ===== -->
-    <section class="stats" aria-label="Números da Fagundes NFC">
-      <div class="container stats__grid">
-        <div class="stat reveal">
-          <strong><span class="js-count" data-target="50" data-prefix="+">0</span></strong>
-          <span>plaquinhas entregues</span>
-        </div>
-        <div class="stat reveal">
-          <strong><span class="js-count" data-target="50">0</span></strong>
-          <span>empresas atendidas</span>
-        </div>
-        <div class="stat reveal">
-          <strong>SP</strong>
-          <span>Atendimento em São Paulo</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== CONTATO RÁPIDO ===== -->
-    <section class="quick" aria-label="Contato">
+    <section class="quick" aria-label="Contato rápido">
       <div class="container quick__grid">
         <a class="qc qc--wa js-wa reveal" href="#" target="_blank" rel="noopener">
           <span class="qc__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></span>
@@ -133,53 +118,43 @@
       </div>
     </section>
 
-    <!-- ===== 3. COMO FUNCIONA ===== -->
-    <section class="section" id="como-funciona">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Como funciona</span>
-          <h2>Simples para o cliente. Poderoso para o seu negócio.</h2>
-          <p>Não precisa baixar aplicativo. Funciona em qualquer celular com NFC, e o QR Code cobre o resto.</p>
-        </header>
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step__num">1</span>
-            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-tap"/></svg></div>
-            <h3>Encosta o celular</h3>
-            <p>O cliente aproxima o celular da plaquinha NFC no balcão, na mesa ou no caixa.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">2</span>
-            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-site"/></svg></div>
-            <h3>Abre o seu site</h3>
-            <p>Na hora aparece a página da sua empresa, com a sua cara e as suas informações.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__num">3</span>
-            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div>
-            <h3>Faz tudo em um toque</h3>
-            <p>Avalia no Google, chama no WhatsApp, segue no Instagram, vê como chegar e paga no Pix.</p>
-          </li>
-        </ol>
-        <ul class="chips reveal">
-          <li>★ Avaliação no Google</li><li>WhatsApp</li><li>Instagram</li><li>Google Maps</li><li>Pix</li>
-        </ul>
+    <!-- ===== 2. DEMONSTRAÇÃO ===== -->
+    <section class="demo" id="demonstracao">
+      <div class="container demo__grid">
+        <figure class="demo__photo reveal">
+          <!-- Para trocar a foto, substitua assets/plaquinhas/elis-boutique.jpg ou mude o caminho abaixo -->
+          <img src="assets/plaquinhas/elis-boutique.jpg" alt="Plaquinha NFC e placa de avaliação do Google no balcão da Elis Boutique" loading="lazy" decoding="async" width="1100" height="825">
+          <figcaption>Em uso no balcão da Elis Boutique</figcaption>
+        </figure>
+        <div class="demo__text reveal">
+          <span class="eyebrow">Na prática</span>
+          <h2>O cliente acessa tudo em segundos</h2>
+          <ul class="ways">
+            <li><span class="ways__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tap"/></svg></span><span><b>Aproxima o celular</b> da plaquinha (NFC)</span></li>
+            <li><span class="ways__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr"/></svg></span><span><b>ou aponta a câmera</b> para o QR Code</span></li>
+          </ul>
+          <p class="demo__result">E abre o site da sua empresa, sem baixar aplicativo:</p>
+          <ul class="chips">
+            <li>★ Avaliação no Google</li><li>WhatsApp</li><li>Instagram</li><li>Google Maps</li><li>Pix</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <!-- ===== 4. SERVIÇOS ===== -->
-    <section class="section section--alt" id="servicos">
+    <!-- ===== 3. KITS ===== -->
+    <section class="section section--alt" id="kits">
       <div class="container">
         <header class="section__head reveal">
-          <span class="eyebrow">Serviços</span>
-          <h2>Tudo o que seu negócio precisa para ser encontrado e lembrado</h2>
+          <span class="eyebrow">Kits e serviços</span>
+          <h2>Escolha o que o seu negócio precisa</h2>
         </header>
 
-        <article class="kit reveal">
+        <article class="kit reveal" id="servicos">
           <div class="kit__info">
             <div class="kit__badge">Mais pedido</div>
             <h3>Kit completo</h3>
-            <p>A solução completa para o seu comércio aparecer no Google e receber clientes no WhatsApp.</p>
+            <p class="kit__for"><b>Ideal para:</b> lojas, salões, clínicas, restaurantes, adegas e pet shops que querem aparecer no Google e receber clientes no WhatsApp.</p>
+            <p class="kit__label">O que vem no kit</p>
             <ul class="checklist">
               <li>Plaquinha NFC com a logo da sua empresa</li>
               <li>Site da sua empresa (WhatsApp, Instagram, Google, Maps e Pix)</li>
@@ -195,93 +170,121 @@
               <figure><img src="assets/plaquinhas/toatoa-google.jpg" alt="Placa de avaliação do Google da Tôa Tôa" loading="lazy" decoding="async" width="1100" height="1100"><figcaption>Placa Google</figcaption></figure>
               <figure><img src="assets/plaquinhas/toatoa-chaveiro.jpg" alt="Chaveirinho NFC" loading="lazy" decoding="async" width="900" height="900"><figcaption>Chaveirinho NFC</figcaption></figure>
             </div>
-            <a class="btn btn--primary btn--lg js-wa" href="#" target="_blank" rel="noopener">
+            <a class="btn btn--primary btn--lg js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero saber mais sobre o Kit completo" href="#" target="_blank" rel="noopener">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-              Quero o meu kit
+              Quero o Kit completo
             </a>
           </div>
         </article>
 
-        <div class="cards">
-          <article class="card reveal">
-            <div class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-site"/></svg></div>
-            <h3>Sites para empresas</h3>
-            <p>WhatsApp, Instagram, avaliação no Google, Maps e Pix em um só lugar, rápido e bonito no celular.</p>
+        <p class="products__title reveal">Ou peça separado</p>
+        <div class="products" role="list">
+          <article class="product reveal" role="listitem">
+            <div class="product__head"><span class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-site"/></svg></span><h3>Site para empresas</h3></div>
+            <ul class="product__list"><li>WhatsApp, Instagram e avaliação no Google</li><li>Maps e Pix em um só lugar</li><li>Rápido e bonito no celular</li></ul>
+            <p class="product__for"><b>Ideal para:</b> quem quer um endereço único para divulgar o negócio.</p>
+            <a class="btn btn--sm btn--outline js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero saber mais sobre o Site para empresas" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pedir informações</a>
           </article>
-          <article class="card reveal">
-            <div class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-tap"/></svg></div>
-            <h3>Placas NFC</h3>
-            <p>Placas para avaliação no Google, Pix e Instagram. É só encostar o celular.</p>
+          <article class="product reveal" role="listitem">
+            <div class="product__head"><span class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-tap"/></svg></span><h3>Placas NFC</h3></div>
+            <ul class="product__list"><li>Placa para avaliação no Google</li><li>Placa para Pix</li><li>Placa para Instagram</li></ul>
+            <p class="product__for"><b>Ideal para:</b> balcão, caixa e mesas. É só encostar o celular.</p>
+            <a class="btn btn--sm btn--outline js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero saber mais sobre as Placas NFC" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pedir informações</a>
           </article>
-          <article class="card reveal">
-            <div class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></div>
-            <h3>Chaveiros NFC</h3>
-            <p>Seu contato e suas redes no chaveiro, para entregar e compartilhar em qualquer lugar.</p>
+          <article class="product reveal" role="listitem">
+            <div class="product__head"><span class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></span><h3>Chaveiros NFC</h3></div>
+            <ul class="product__list"><li>Seu contato e suas redes no chaveiro</li><li>Para entregar e compartilhar</li></ul>
+            <p class="product__for"><b>Ideal para:</b> divulgar o negócio em qualquer lugar.</p>
+            <a class="btn btn--sm btn--outline js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero saber mais sobre os Chaveiros NFC" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pedir informações</a>
           </article>
-          <article class="card reveal">
-            <div class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-brush"/></svg></div>
-            <h3>Artes e identidade visual</h3>
-            <p>Criação de logo, artes e identidade visual para sua marca ficar profissional.</p>
+          <article class="product reveal" role="listitem">
+            <div class="product__head"><span class="card__ico"><svg viewBox="0 0 24 24"><use href="#i-brush"/></svg></span><h3>Artes e identidade visual</h3></div>
+            <ul class="product__list"><li>Criação de logo</li><li>Artes e identidade visual</li></ul>
+            <p class="product__for"><b>Ideal para:</b> quem quer uma marca com cara profissional.</p>
+            <a class="btn btn--sm btn--outline js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero saber mais sobre Artes e identidade visual" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Pedir informações</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== 5. GALERIA ===== -->
-    <section class="section" id="galeria">
-      <div class="container">
+    <!-- ===== 4. CLIENTES ===== -->
+    <section class="section" id="clientes">
+      <div class="container" id="trabalhos">
         <header class="section__head reveal">
-          <span class="eyebrow">Galeria</span>
-          <h2>Algumas plaquinhas que já criamos</h2>
-          <p>Toque em uma foto para ampliar.</p>
-        </header>
-        <div class="gallery" id="galeria-grid"></div>
-      </div>
-    </section>
-
-    <!-- ===== 6. PORTFÓLIO ===== -->
-    <section class="section section--alt" id="trabalhos">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Portfólio</span>
-          <h2>Empresas atendidas</h2>
-          <p>Conheça alguns dos negócios que já usam a Fagundes NFC.</p>
+          <span class="eyebrow">Clientes</span>
+          <h2>Trabalhos feitos para clientes</h2>
+          <p>Toque em um cliente para abrir o site dele.</p>
         </header>
         <div class="filters" role="group" aria-label="Filtrar por segmento">
-          <button class="filter is-active" data-filter="Todos">Todos</button>
-          <button class="filter" data-filter="Beleza">Beleza</button>
-          <button class="filter" data-filter="Saúde">Saúde</button>
-          <button class="filter" data-filter="Alimentação e Bebidas">Alimentação e Bebidas</button>
-          <button class="filter" data-filter="Comércio e Serviços">Comércio e Serviços</button>
+          <button class="filter is-active" data-filter="Todos" type="button">Todos</button>
+          <button class="filter" data-filter="Beleza" type="button">Beleza</button>
+          <button class="filter" data-filter="Saúde" type="button">Saúde</button>
+          <button class="filter" data-filter="Alimentação e Bebidas" type="button">Alimentação e Bebidas</button>
+          <button class="filter" data-filter="Comércio e Serviços" type="button">Comércio e Serviços</button>
         </div>
         <div class="portfolio" id="portfolio-grid"></div>
       </div>
-    </section>
 
-    <!-- ===== 7. LOGOS ===== -->
-    <section class="logos" aria-label="Empresas que já confiam na Fagundes NFC">
-      <p class="logos__title">Empresas que já confiam na Fagundes NFC</p>
-      <div class="marquee">
-        <div class="marquee__track" id="logos-track"></div>
+      <div class="container" id="galeria">
+        <h3 class="sub__title reveal">Mais plaquinhas que já criamos <span>Toque para ampliar</span></h3>
+        <div class="gallery" id="galeria-grid"></div>
+      </div>
+
+      <div class="logos" aria-label="Empresas que já confiam na Fagundes NFC">
+        <p class="logos__title">Empresas que já confiam na Fagundes NFC</p>
+        <div class="marquee">
+          <div class="marquee__track" id="logos-track"></div>
+        </div>
       </div>
     </section>
 
-    <!-- ===== 9. CTA FINAL ===== -->
+    <!-- ===== 5. COMO FUNCIONA ===== -->
+    <section class="section section--alt" id="como-funciona">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Do pedido à entrega em 3 passos</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-box"/></svg></div>
+            <h3>Escolha o kit</h3>
+            <p>Me chama no WhatsApp e escolha o kit ou os itens que fazem sentido para o seu negócio.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-brush"/></svg></div>
+            <h3>Personalização</h3>
+            <p>Montamos as plaquinhas e o site com a sua logo, WhatsApp, Instagram, Google, Maps e Pix.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <div class="step__ico"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+            <h3>Entrega</h3>
+            <p>Você recebe tudo pronto para usar, com atendimento em São Paulo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 6. CHAMADA FINAL ===== -->
     <section class="cta" id="contato">
       <div class="container">
         <div class="cta__box reveal">
           <h2>Mais de 50 plaquinhas entregues. <span class="grad">A próxima pode ser a do seu negócio.</span></h2>
-          <p>Me chama no WhatsApp e monte o kit da sua empresa.</p>
+          <p>Me chama no WhatsApp e peça uma sugestão ou orçamento para a sua empresa.</p>
           <div class="cta__btns">
-            <a class="btn btn--primary btn--lg js-wa" href="#" target="_blank" rel="noopener">
+            <a class="btn btn--primary btn--lg js-wa" data-wa-msg="Olá! Vi o site da Fagundes NFC e quero uma sugestão/orçamento para o meu negócio" href="#" target="_blank" rel="noopener">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-              Chamar no WhatsApp
+              Pedir orçamento no WhatsApp
             </a>
             <a class="btn btn--ghost btn--lg" href="https://www.instagram.com/fagundes.nfc/" target="_blank" rel="noopener">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>
               @fagundes.nfc
             </a>
           </div>
+          <p class="cta__pix">Pix (CPF): <b>443.764.458-19</b> <button class="link-btn js-pix" data-pix="44376445819" type="button">Copiar</button></p>
         </div>
       </div>
     </section>
@@ -330,6 +333,9 @@
     <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="5"/><path d="m11.5 11.5 8-8M16 7l2.5 2.5M18.5 4.5 21 7"/></g></symbol>
     <symbol id="i-brush" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5 11 18l-5-5 8.5-8.5Z"/><path d="M6 13c-2 0-3 1.5-3 3.5S2 20 2 20s3 0 4.5-.5S9 17.5 9 16"/></g></symbol>
     <symbol id="i-pix" viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 16.9a2.9 2.9 0 0 1-2.06-.85l-2.97-2.97a.56.56 0 0 0-.78 0l-2.98 2.98a2.9 2.9 0 0 1-2.06.85h-.58l3.76 3.76a3 3 0 0 0 4.24 0l3.77-3.77h-.34Zm-11.45-9.8a2.9 2.9 0 0 1 2.06.85l2.98 2.98a.55.55 0 0 0 .78 0l2.97-2.97a2.9 2.9 0 0 1 2.06-.85h.34l-3.77-3.77a3 3 0 0 0-4.24 0L5.57 7.1h.58Zm14.44 2.78-2.28-2.28a.44.44 0 0 1-.16.03H17.1a2 2 0 0 0-1.42.59l-2.97 2.97a1.4 1.4 0 0 1-1.98 0L7.75 8.21a2 2 0 0 0-1.42-.59H5.06a.43.43 0 0 1-.15-.03L2.62 9.88a3 3 0 0 0 0 4.24l2.29 2.29a.43.43 0 0 1 .15-.03h1.27a2 2 0 0 0 1.42-.59l2.98-2.98a1.43 1.43 0 0 1 1.98 0l2.97 2.97a2 2 0 0 0 1.42.59h1.04c.06 0 .11.01.16.03l2.28-2.28a3 3 0 0 0 0-4.24Z"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16.5 9"/></g></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
     <symbol id="i-ext" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g></symbol>
   </svg>

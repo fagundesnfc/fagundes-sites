@@ -2,7 +2,8 @@
 (function () {
   "use strict";
 
-  var WHATSAPP = "https://wa.me/5511989618187?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Fagundes%20NFC%20e%20quero%20saber%20mais";
+  var WA_NUMERO = "5511989618187";
+  var WA_MSG = "Olá! Vi o site da Fagundes NFC e quero saber mais";
   var projetos = typeof PROJETOS !== "undefined" ? PROJETOS : [];
   var galeria = typeof GALERIA !== "undefined" ? GALERIA : [];
 
@@ -15,7 +16,11 @@
   function temLink(l) { return l && l.trim() !== "" && l.trim() !== "[LINK]"; }
 
   /* ---------- Links de WhatsApp ---------- */
-  document.querySelectorAll(".js-wa").forEach(function (a) { a.href = WHATSAPP; });
+  // Cada botão pode ter sua própria mensagem em data-wa-msg
+  document.querySelectorAll(".js-wa").forEach(function (a) {
+    var msg = a.getAttribute("data-wa-msg") || WA_MSG;
+    a.href = "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(msg);
+  });
 
   /* ---------- Ano no rodapé ---------- */
   var ano = document.getElementById("ano");
@@ -29,16 +34,17 @@
       var media = p.foto
         ? '<img src="' + esc(p.foto) + '" alt="Plaquinha NFC da ' + esc(p.nome) + '" loading="lazy" decoding="async" onerror="this.outerHTML=PH_FOTO_HTML">'
         : PH_FOTO;
-      var botao = temLink(p.link)
-        ? '<a class="btn btn--sm btn--outline" href="' + esc(p.link) + '" target="_blank" rel="noopener">Ver site <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></a>'
-        : "";
+      var link = temLink(p.link);
       var local = p.local ? '<span class="pcard__loc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>' + esc(p.local) + "</span>" : "";
-      return '<article class="pcard reveal" data-cat="' + esc(p.categoria) + '">' +
-        '<div class="pcard__media">' + media + "</div>" +
+      var ver = link ? '<span class="pcard__go">Ver site <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>' : "";
+      var corpo = '<div class="pcard__media">' + media + "</div>" +
         '<div class="pcard__body">' +
           '<span class="pcard__tag">' + esc(p.segmento) + "</span>" +
-          "<h3>" + esc(p.nome) + "</h3>" + local + botao +
-        "</div></article>";
+          "<h3>" + esc(p.nome) + "</h3>" + local + ver +
+        "</div>";
+      return link
+        ? '<a class="pcard pcard--link reveal" data-cat="' + esc(p.categoria) + '" href="' + esc(p.link) + '" target="_blank" rel="noopener" aria-label="Abrir o site da ' + esc(p.nome) + '">' + corpo + "</a>"
+        : '<article class="pcard reveal" data-cat="' + esc(p.categoria) + '">' + corpo + "</article>";
     }).join("");
   }
   window.PH_FOTO_HTML = PH_FOTO;
@@ -143,21 +149,21 @@
     document.body.removeChild(ta);
     return ok;
   }
-  var pixBtn = document.getElementById("copiar-pix");
-  if (pixBtn) {
+  document.querySelectorAll("#copiar-pix, .js-pix").forEach(function (pixBtn) {
+    var textoOriginal = pixBtn.textContent;
     pixBtn.addEventListener("click", function () {
       var chave = pixBtn.getAttribute("data-pix");
       function ok() {
         pixBtn.textContent = "Chave copiada!";
         pixBtn.classList.add("is-done");
         aviso("Chave copiada!");
-        setTimeout(function () { pixBtn.textContent = "Copiar chave Pix"; pixBtn.classList.remove("is-done"); }, 2500);
+        setTimeout(function () { pixBtn.textContent = textoOriginal; pixBtn.classList.remove("is-done"); }, 2500);
       }
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(chave).then(ok, function () { if (copiarFallback(chave)) ok(); });
       } else if (copiarFallback(chave)) { ok(); }
     });
-  }
+  });
 
   /* ---------- Contadores animados ---------- */
   var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
