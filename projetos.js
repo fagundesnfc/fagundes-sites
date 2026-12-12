@@ -88,6 +88,14 @@ const PROJETOS = [
     fotoGoogle: "assets/plaquinhas/sao-caetano-google.jpg"
   },
   {
+    nome: "Bella Esmalteria Spa",
+    segmento: "Esmalteria e spa",
+    categoria: "Beleza",
+    local: "",
+    link: "https://6af4c9f42d950.site123.me",
+    foto: "assets/plaquinhas/bella-esmalteria.jpg"
+  },
+  {
     nome: "Grupo Alencar",
     segmento: "Odontologia e harmonização facial",
     categoria: "Saúde",
