@@ -70,6 +70,24 @@ const PROJETOS = [
     foto: "assets/plaquinhas/espetinho-apolo.jpg"
   },
   {
+    nome: "Chute Inicial Corinthians",
+    segmento: "Escolinha de futebol",
+    categoria: "Comércio e Serviços",
+    local: "Guaianazes",
+    link: "https://chute-inicial-futebol-com-arte.lovable.app",
+    foto: "assets/plaquinhas/chute-inicial.jpg",
+    fotoGoogle: "assets/plaquinhas/chute-inicial-google.jpg"
+  },
+  {
+    nome: "A.D. São Caetano",
+    segmento: "Escolinha de futebol",
+    categoria: "Comércio e Serviços",
+    local: "Guaianazes",
+    link: "https://sao-caetano-escolinha-hub.lovable.app",
+    foto: "assets/plaquinhas/sao-caetano.jpg",
+    fotoGoogle: "assets/plaquinhas/sao-caetano-google.jpg"
+  },
+  {
     nome: "Grupo Alencar",
     segmento: "Odontologia e harmonização facial",
     categoria: "Saúde",
