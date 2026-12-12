@@ -91,7 +91,7 @@ const PROJETOS = [
     nome: "Bella Esmalteria Spa",
     segmento: "Esmalteria e spa",
     categoria: "Beleza",
-    local: "",
+    local: "Guaianazes",
     link: "https://6af4c9f42d950.site123.me",
     foto: "assets/plaquinhas/bella-esmalteria.jpg"
   },
