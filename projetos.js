@@ -16,6 +16,9 @@
    - foto:      foto da PLAQUINHA desse cliente, dentro de
                 assets/plaquinhas/ (ex.: "assets/plaquinhas/toatoa-adega.jpg").
                 Deixe "" e o card mostra o espaço "Foto da plaquinha".
+   - fotoGoogle: (opcional) foto da plaquinha de AVALIAÇÃO NO GOOGLE
+                desse cliente. Se tiver, o card mostra as duas fotos
+                lado a lado. Se não tiver, apague a linha ou deixe "".
 
    O número "empresas atendidas" lá em cima é fixo (50).
    Para mudar, edite data-target="50" no index.html.
@@ -28,7 +31,8 @@ const PROJETOS = [
     categoria: "Alimentação e Bebidas",
     local: "Guaianazes",
     link: "https://fagundesnfc.github.io/toatoa-adega",
-    foto: "assets/plaquinhas/toatoa.jpg"
+    foto: "assets/plaquinhas/toatoa.jpg",
+    fotoGoogle: "assets/plaquinhas/toatoa-google.jpg"
   },
   {
     nome: "Weliton Som",
@@ -36,7 +40,8 @@ const PROJETOS = [
     categoria: "Comércio e Serviços",
     local: "Vila Fukuya",
     link: "https://fagundesnfc.github.io/weliton-som",
-    foto: "assets/plaquinhas/weliton-som.jpg"
+    foto: "assets/plaquinhas/weliton-som.jpg",
+    fotoGoogle: "assets/plaquinhas/weliton-som-google.jpg"
   },
   {
     nome: "Studio Sofis",
@@ -44,7 +49,8 @@ const PROJETOS = [
     categoria: "Beleza",
     local: "",
     link: "https://pixel-perfect-replay-66247.lovable.app",
-    foto: "assets/plaquinhas/studio-sofis.jpg"
+    foto: "assets/plaquinhas/studio-sofis.jpg",
+    fotoGoogle: "assets/plaquinhas/studio-sofis-google.jpg"
   },
   {
     nome: "3R Grill",
@@ -52,7 +58,8 @@ const PROJETOS = [
     categoria: "Alimentação e Bebidas",
     local: "",
     link: "https://r-grill-meat-market.lovable.app",
-    foto: "assets/plaquinhas/3r-grill.jpg"
+    foto: "assets/plaquinhas/3r-grill.jpg",
+    fotoGoogle: "assets/plaquinhas/3r-grill-google.jpg"
   },
   {
     nome: "Grupo Alencar",
@@ -76,7 +83,8 @@ const PROJETOS = [
     categoria: "Comércio e Serviços",
     local: "",
     link: "https://morekos-pocket-bazaar.lovable.app",
-    foto: "assets/plaquinhas/morekos-virtual.jpg"
+    foto: "assets/plaquinhas/morekos-virtual.jpg",
+    fotoGoogle: "assets/plaquinhas/morekos-virtual-google.jpg"
   },
   {
     nome: "Pet Beto",
@@ -84,7 +92,8 @@ const PROJETOS = [
     categoria: "Comércio e Serviços",
     local: "",
     link: "https://beto-paws-and-polish.lovable.app",
-    foto: "assets/plaquinhas/pet-beto.jpg"
+    foto: "assets/plaquinhas/pet-beto.jpg",
+    fotoGoogle: "assets/plaquinhas/pet-beto-google.jpg"
   },
   {
     nome: "JM Real Construção & Decoração",
@@ -92,7 +101,8 @@ const PROJETOS = [
     categoria: "Comércio e Serviços",
     local: "Ferraz de Vasconcelos",
     link: "https://jm-real-lar-e-acabamento.lovable.app",
-    foto: "assets/plaquinhas/jm-real.jpg"
+    foto: "assets/plaquinhas/jm-real.jpg",
+    fotoGoogle: "assets/plaquinhas/jm-real-google.jpg"
   },
   {
     nome: "Barbearia do Pedrinho",

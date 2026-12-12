@@ -34,10 +34,15 @@
       var media = p.foto
         ? '<img src="' + esc(p.foto) + '" alt="Plaquinha NFC da ' + esc(p.nome) + '" loading="lazy" decoding="async" onerror="this.outerHTML=PH_FOTO_HTML">'
         : PH_FOTO;
+      var duplo = !!(p.foto && p.fotoGoogle);
+      if (duplo) {
+        media = '<figure class="pcard__half">' + media + '<figcaption>Site</figcaption></figure>' +
+          '<figure class="pcard__half"><img src="' + esc(p.fotoGoogle) + '" alt="Plaquinha de avaliação no Google da ' + esc(p.nome) + '" loading="lazy" decoding="async"><figcaption>Google</figcaption></figure>';
+      }
       var link = temLink(p.link);
       var local = p.local ? '<span class="pcard__loc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>' + esc(p.local) + "</span>" : "";
       var ver = link ? '<span class="pcard__go">Ver site <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ext"/></svg></span>' : "";
-      var corpo = '<div class="pcard__media">' + media + "</div>" +
+      var corpo = '<div class="pcard__media' + (duplo ? " pcard__media--duo" : "") + '">' + media + "</div>" +
         '<div class="pcard__body">' +
           '<span class="pcard__tag">' + esc(p.segmento) + "</span>" +
           "<h3>" + esc(p.nome) + "</h3>" + local + ver +

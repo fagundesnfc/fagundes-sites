@@ -292,6 +292,9 @@ a.qc:hover { transform: translateY(-3px); border-color: rgba(0,229,160,.35); }
 .pcard__media { aspect-ratio: 1; overflow: hidden; background: var(--surface-2); }
 .pcard__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--ease); }
 .pcard:hover .pcard__media img { transform: scale(1.05); }
+.pcard__media--duo { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.pcard__half { position: relative; margin: 0; overflow: hidden; min-width: 0; }
+.pcard__half figcaption { position: absolute; left: 6px; bottom: 6px; padding: 2px 7px; border-radius: 999px; background: rgba(0,0,0,.65); color: #fff; font-size: .62rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 .pcard__ph { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: var(--muted); font-size: .75rem; font-weight: 600;
   border: 2px dashed rgba(255,255,255,.12); border-radius: var(--radius) var(--radius) 0 0;
   background: radial-gradient(circle at 20% 10%, rgba(0,229,160,.12), transparent 50%), radial-gradient(circle at 90% 100%, rgba(108,92,255,.18), transparent 55%), var(--surface-2); }
