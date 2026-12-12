@@ -62,6 +62,14 @@ const PROJETOS = [
     fotoGoogle: "assets/plaquinhas/3r-grill-google.jpg"
   },
   {
+    nome: "Espetinhos Apolo",
+    segmento: "Restaurante e espetinhos",
+    categoria: "Alimentação e Bebidas",
+    local: "",
+    link: "https://fagundesnfc.github.io/espetinho-apolo/",
+    foto: "assets/plaquinhas/espetinho-apolo.jpg"
+  },
+  {
     nome: "Grupo Alencar",
     segmento: "Odontologia e harmonização facial",
     categoria: "Saúde",
