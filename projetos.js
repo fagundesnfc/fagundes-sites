@@ -65,7 +65,7 @@ const PROJETOS = [
     nome: "Espetinhos Apolo",
     segmento: "Restaurante e espetinhos",
     categoria: "Alimentação e Bebidas",
-    local: "",
+    local: "Guarulhos",
     link: "https://fagundesnfc.github.io/espetinho-apolo/",
     foto: "assets/plaquinhas/espetinho-apolo.jpg"
   },
